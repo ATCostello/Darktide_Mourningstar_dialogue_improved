@@ -1,5 +1,6 @@
 local mod = get_mod("Mourningstar_dialogue_improved")
-local gradient_text = mod:io_dofile("Mourningstar_dialogue_improved/scripts/mods/Mourningstar_dialogue_improved/utils/gradient_text")
+local gradient_text =
+	mod:io_dofile("Mourningstar_dialogue_improved/scripts/mods/Mourningstar_dialogue_improved/utils/gradient_text")
 
 local colours = {
 	title = "200,140,20",
