@@ -8,5 +8,7 @@ return {
 			mod_localization = "Mourningstar_dialogue_improved/scripts/mods/Mourningstar_dialogue_improved/Mourningstar_dialogue_improved_localization",
 		})
 	end,
-	packages = {},
+	packages = {
+		"packages/ui/hud/mission_speaker_popup/mission_speaker_popup",
+	},
 }
