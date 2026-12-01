@@ -1,5 +1,8 @@
 local mod = get_mod("Mourningstar_dialogue_improved")
 
+local hold_packages = mod:io_dofile("Mourningstar_dialogue_improved/scripts/mods/Mourningstar_dialogue_improved/utils/package_hold")
+hold_packages()
+
 mod.enabled = mod:is_enabled()
 mod.showRadio = false
 mod.playing_dialogue = nil
